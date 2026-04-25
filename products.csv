@@ -1,13 +1,13 @@
-id,name,category,description,image
-1,Phone,Electronics,Smartphone with camera,phone.jpg
-2,Laptop,Electronics,Work and gaming laptop,laptop.jpg
-3,Headphones,Electronics,Wireless sound device,headphones.jpg
-4,Tshirt,Clothing,Cotton casual wear,tshirt.jpg
-5,Jeans,Clothing,Denim pants,jeans.jpg
-6,Shoes,Footwear,Running shoes,shoes.jpg
-7,Tablet,Electronics,Portable touchscreen device,phone.jpg
-8,Smartwatch,Electronics,Wearable smart device,phone.jpg
-9,Jacket,Clothing,Winter warm jacket,tshirt.jpg
-10,Sneakers,Footwear,Casual comfortable shoes,shoes.jpg
-11,Formal Shoes,Footwear,Office wear shoes,shoes.jpg
-12,Hoodie,Clothing,Comfortable casual hoodie,tshirt.jpg
+id,name,category,description,image,price,rating
+1,Phone,Electronics,Smartphone with camera,phone.jpg,15000,4.5
+2,Laptop,Electronics,Work and gaming laptop,laptop.jpg,55000,4.7
+3,Headphones,Electronics,Wireless sound device,headphones.jpg,2000,4.3
+4,Tshirt,Clothing,Cotton casual wear,tshirt.jpg,500,4.1
+5,Jeans,Clothing,Denim pants,jeans.jpg,1200,4.2
+6,Shoes,Footwear,Running shoes,shoes.jpg,2500,4.4
+7,Tablet,Electronics,Portable device,phone.jpg,12000,4.3
+8,Smartwatch,Electronics,Wearable device,phone.jpg,3000,4.2
+9,Jacket,Clothing,Winter wear,tshirt.jpg,1800,4.5
+10,Sneakers,Footwear,Casual shoes,shoes.jpg,2200,4.3
+11,Formal Shoes,Footwear,Office shoes,shoes.jpg,2700,4.4
+12,Hoodie,Clothing,Casual hoodie,tshirt.jpg,900,4.2

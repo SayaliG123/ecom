@@ -36,6 +36,16 @@
             border-radius: 10px;
         }
 
+        .btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 8px 12px;
+            background: #333;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
         .back-btn {
             display: inline-block;
             margin: 30px;
@@ -44,25 +54,23 @@
             color: white;
             text-decoration: none;
             border-radius: 10px;
-            font-size: 16px;
-        }
-
-        .back-btn:hover {
-            opacity: 0.9;
         }
     </style>
 </head>
 <body>
 
-<h2>Selected Product: {{product}}</h2>
+<h2>Selected: {{product}}</h2>
 
-<h3>Recommended Products:</h3>
+<h3>Recommended Products</h3>
 
 {% for r in results %}
 <div class="card">
     <img src="{{ url_for('static', filename='images/' + r.image) }}">
     <h4>{{r.name}}</h4>
     <p>{{r.category}}</p>
+    <p>₹{{r.price}}</p>
+    <p>⭐ {{r.rating}}</p>
+    <a href="/add_to_cart/{{r.name}}" class="btn">Add to Cart</a>
 </div>
 {% endfor %}
 

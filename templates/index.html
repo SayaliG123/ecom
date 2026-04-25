@@ -24,16 +24,12 @@
             box-shadow: 0 15px 30px rgba(0,0,0,0.3);
         }
 
-        h2 {
-            margin-bottom: 20px;
-        }
-
-        select {
+        select, input {
             width: 90%;
             padding: 10px;
             border-radius: 8px;
             border: 1px solid #ccc;
-            margin-bottom: 20px;
+            margin: 10px 0;
         }
 
         button {
@@ -43,7 +39,6 @@
             border: none;
             border-radius: 10px;
             cursor: pointer;
-            font-size: 16px;
         }
 
         button:hover {
@@ -54,7 +49,7 @@
 <body>
 
 <div class="container">
-    <h2>🛍️ Select Product</h2>
+    <h2>🛍 Select Product</h2>
 
     <form action="/recommend" method="post">
         <select name="product">
@@ -62,9 +57,16 @@
             <option value="{{p}}">{{p}}</option>
             {% endfor %}
         </select>
-
         <br>
         <button type="submit">Get Recommendations</button>
+    </form>
+
+    <h3>🔍 Search</h3>
+
+    <form action="/search" method="post">
+        <input type="text" name="query" placeholder="Search product">
+        <br>
+        <button type="submit">Search</button>
     </form>
 </div>
 

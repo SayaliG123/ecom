@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cart</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #89f7fe, #66a6ff);
+            text-align: center;
+        }
+
+        h2 {
+            margin-top: 20px;
+            color: #333;
+        }
+
+        .cart-container {
+            width: 80%;
+            margin: 30px auto;
+        }
+
+        .card {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: white;
+            padding: 15px;
+            margin: 10px;
+            border-radius: 12px;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+        }
+
+        .card img {
+            width: 100px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .info {
+            flex: 1;
+            text-align: left;
+            margin-left: 15px;
+        }
+
+        .price {
+            font-weight: bold;
+            color: green;
+        }
+
+        .btn {
+            padding: 8px 12px;
+            background: red;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: darkred;
+        }
+
+        .total {
+            font-size: 20px;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin: 20px;
+            padding: 12px 20px;
+            background: #333;
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+        }
+
+        .checkout-btn {
+            display: inline-block;
+            padding: 12px 20px;
+            background: green;
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+        }
+
+        .empty {
+            margin-top: 50px;
+            font-size: 18px;
+            color: #444;
+        }
+    </style>
+</head>
+<body>
+
+<h2>🛒 Your Cart</h2>
+
+<div class="cart-container">
+
+{% if items %}
+    {% set total = 0 %}
+    {% for item in items %}
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/' + item.image) }}">
+
+        <div class="info">
+            <h4>{{item.name}}</h4>
+            <p>{{item.category}}</p>
+        </div>
+
+        <div class="price">
+            ₹{{item.price}}
+        </div>
+    </div>
+
+    {% set total = total + item.price %}
+    {% endfor %}
+
+    <div class="total">
+        Total: ₹{{ total }}
+    </div>
+
+    <br>
+    <a href="/" class="back-btn">⬅ Continue Shopping</a>
+    <a href="#" class="checkout-btn">Proceed to Checkout</a>
+
+{% else %}
+    <div class="empty">
+        Your cart is empty 😢
+    </div>
+    <a href="/" class="back-btn">Go Shopping</a>
+{% endif %}
+
+</div>
+
+</body>
+</html>
