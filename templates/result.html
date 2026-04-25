@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Results</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+            text-align: center;
+        }
+
+        h2 {
+            margin-top: 20px;
+        }
+
+        .card {
+            display: inline-block;
+            background: white;
+            padding: 15px;
+            margin: 15px;
+            width: 220px;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin: 30px;
+            padding: 12px 20px;
+            background: linear-gradient(to right, #667eea, #764ba2);
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            font-size: 16px;
+        }
+
+        .back-btn:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Selected Product: {{product}}</h2>
+
+<h3>Recommended Products:</h3>
+
+{% for r in results %}
+<div class="card">
+    <img src="{{ url_for('static', filename='images/' + r.image) }}">
+    <h4>{{r.name}}</h4>
+    <p>{{r.category}}</p>
+</div>
+{% endfor %}
+
+<br>
+<a href="/" class="back-btn">⬅ Go Back</a>
+
+</body>
+</html>

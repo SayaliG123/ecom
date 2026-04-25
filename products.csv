@@ -1,0 +1,13 @@
+id,name,category,description,image
+1,Phone,Electronics,Smartphone with camera,phone.jpg
+2,Laptop,Electronics,Work and gaming laptop,laptop.jpg
+3,Headphones,Electronics,Wireless sound device,headphones.jpg
+4,Tshirt,Clothing,Cotton casual wear,tshirt.jpg
+5,Jeans,Clothing,Denim pants,jeans.jpg
+6,Shoes,Footwear,Running shoes,shoes.jpg
+7,Tablet,Electronics,Portable touchscreen device,phone.jpg
+8,Smartwatch,Electronics,Wearable smart device,phone.jpg
+9,Jacket,Clothing,Winter warm jacket,tshirt.jpg
+10,Sneakers,Footwear,Casual comfortable shoes,shoes.jpg
+11,Formal Shoes,Footwear,Office wear shoes,shoes.jpg
+12,Hoodie,Clothing,Comfortable casual hoodie,tshirt.jpg
