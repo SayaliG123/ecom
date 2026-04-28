@@ -5,9 +5,9 @@ id,name,category,description,image,price,rating
 4,Tshirt,Clothing,Cotton casual wear,tshirt.jpg,500,4.1
 5,Jeans,Clothing,Denim pants,jeans.jpg,1200,4.2
 6,Shoes,Footwear,Running shoes,shoes.jpg,2500,4.4
-7,Tablet,Electronics,Portable device,phone.jpg,12000,4.3
-8,Smartwatch,Electronics,Wearable device,phone.jpg,3000,4.2
-9,Jacket,Clothing,Winter wear,tshirt.jpg,1800,4.5
-10,Sneakers,Footwear,Casual shoes,shoes.jpg,2200,4.3
-11,Formal Shoes,Footwear,Office shoes,shoes.jpg,2700,4.4
-12,Hoodie,Clothing,Casual hoodie,tshirt.jpg,900,4.2
+7,Tablet,Electronics,Portable touchscreen device,tablet.jpg,12000,4.3
+8,Smartwatch,Electronics,Wearable smart device,smartwatch.jpg,3000,4.2
+9,Jacket,Clothing,Winter warm jacket,jacket.jpg,1800,4.5
+10,Sneakers,Footwear,Casual comfortable shoes,sneakers.jpg,2200,4.3
+11,Formal Shoes,Footwear,Office wear shoes,formalshoes.jpg,2700,4.4
+12,Hoodie,Clothing,Comfortable casual hoodie,hoodie.jpg,900,4.2
